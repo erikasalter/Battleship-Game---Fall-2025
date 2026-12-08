@@ -1,3 +1,5 @@
+This project was based on an assignment I completed for my Introduction to Imperative Programming course. I did not know any C before this class.
+
 Disclaimer: Hasbro Games owns the title to this game.
 
 Please include gamefunction.c and main.c when compiling. 
